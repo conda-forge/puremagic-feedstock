@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "2.3.0"
+  version: "2.3.1"
   python_check_max: "3.15"
   python_min: "3.12"
   # the test fixtures are large, and have weird, sometimes intentionally misbehaved binaries
@@ -14,7 +14,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/puremagic/puremagic-${{ version }}.tar.gz
-  sha256: b54e4a69dd37c50bacc879380f132382ab4e9a935529628c8975abcc73e10640
+  sha256: 9952f4aaba65e90f6fda5c99badc0c4c20dce475591ba2c7eefea616cc950915
 
 build:
   number: 0
